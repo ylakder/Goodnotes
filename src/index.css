@@ -1,0 +1,88 @@
+/* index.css */
+:root {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #2A2A1F;
+  background: #faf9f7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-width: 360px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #C66B3D;
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #9A4521;
+  background: #E1D4BC;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8CAAF;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B4562B;
+}
+
+
+.app-startup-screen { min-height: 100vh; display: grid; place-items: center; padding: 32px; color: #4A4A36; background: #faf9f7; font-size: 14px; font-weight: 600; text-align: center; }
+.app-startup-error { color: #a23f48; background: #fff8f8; }
+:root[data-theme="dark"] .app-startup-screen { color: #E3925F; background: #1B1E15; }
+:root[data-theme="dark"] .app-startup-error { color: #f1a4aa; }
+
+/* Arabic typeface is bundled locally through @fontsource/ibm-plex-sans-arabic. */
+:root[data-language="ar"],
+:root[data-language="ar"] body,
+:root[data-language="ar"] button,
+:root[data-language="ar"] input,
+:root[data-language="ar"] textarea,
+:root[data-language="ar"] select {
+  font-family: "IBM Plex Sans Arabic", "Segoe UI", sans-serif !important;
+}
+:root[dir="rtl"] body { direction: rtl; text-align: right; }
+:root[dir="rtl"] input[type="number"],
+:root[dir="rtl"] input[type="range"] { direction: ltr; text-align: center; }
